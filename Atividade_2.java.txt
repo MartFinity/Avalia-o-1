@@ -1,0 +1,33 @@
+﻿import java.util.Scanner;
+
+public class Atividades {
+        Scanner input = new Scanner(System.in);
+        System.out.println("==Atividade 2==");
+
+        System.out.print("Qual a temperatura em graus celsius(C)? ");
+
+        double celsius1 = input.nextDouble();
+
+        double fahrenheit = (celsius1 * 9 / 5) + 32;
+
+        double kelvin = celsius1 + 273.15;
+
+        System.out.println("\n=== Convertendo em fahrenheit(F) e kelvin(K) ===\n");
+
+        System.out.printf(" %.2f C = %.2f F\n", celsius1, fahrenheit);
+
+        System.out.printf(" %.2f C = %.2f K\n\n", celsius1, kelvin);
+
+        System.out.println("Valores:");
+
+        System.out.printf("Celsius: %.2f C\n", celsius1);
+
+        System.out.printf("Fahrenheit: %.2f F\n", fahrenheit);
+
+        System.out.printf("Kelvin: %.2f K\n", kelvin);
+
+        input.close();
+    }
+}
+
+Link:https://www.programiz.com/online-compiler/6X1grqBmRQfmJ
